@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>You Are Invited</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body { width: 1024px; height: 1024px; }
+  body {
+    background: #f3e7cd;
+    font-family: Georgia, "Times New Roman", serif;
+    color: #2e2418;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .card {
+    width: 944px;
+    height: 944px;
+    background: #fbf4e2;
+    border: 3px solid #b3541e;
+    outline: 10px solid #fbf4e2;
+    box-shadow: 0 0 0 13px #b3541e;
+    padding: 44px 64px 40px 64px;
+    display: flex;
+    flex-direction: column;
+  }
+  .scene {
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    gap: 56px;
+    margin-bottom: 10px;
+  }
+  h1 {
+    text-align: center;
+    font-size: 62px;
+    letter-spacing: 3px;
+    color: #b3541e;
+    font-weight: bold;
+    margin: 6px 0 4px 0;
+  }
+  .rule {
+    border: none;
+    border-top: 2px solid #b3541e;
+    width: 300px;
+    margin: 10px auto 20px auto;
+  }
+  .salutation { font-size: 33px; font-weight: bold; margin-bottom: 14px; }
+  p { font-size: 29px; line-height: 1.42; margin-bottom: 14px; }
+  .intro { margin-bottom: 10px; }
+  .find { margin-bottom: 8px; }
+  ul { list-style: none; margin: 0 0 14px 12px; }
+  li { font-size: 28.5px; line-height: 1.38; margin-bottom: 7px; }
+  .closing { margin-top: 2px; margin-bottom: 10px; }
+  .signoff {
+    font-size: 28px;
+    font-style: italic;
+    text-align: right;
+    color: #b3541e;
+    margin-top: auto;
+  }
+</style>
+</head>
+<body>
+  <div class="card">
+    <div class="scene">
+      <!-- little house -->
+      <svg width="120" height="104" viewBox="0 0 120 104">
+        <polygon points="60,6 114,52 6,52" fill="#b3541e"/>
+        <rect x="22" y="52" width="76" height="46" fill="#e8cf9f"/>
+        <rect x="50" y="70" width="20" height="28" fill="#7a4a21"/>
+        <rect x="30" y="60" width="14" height="14" fill="#fbf4e2"/>
+        <rect x="76" y="60" width="14" height="14" fill="#fbf4e2"/>
+      </svg>
+      <!-- steaming cup -->
+      <svg width="104" height="104" viewBox="0 0 104 104">
+        <path d="M38 18 q6 -8 0 -16" stroke="#b3541e" stroke-width="5" fill="none" stroke-linecap="round"/>
+        <path d="M56 18 q6 -8 0 -16" stroke="#b3541e" stroke-width="5" fill="none" stroke-linecap="round"/>
+        <path d="M20 34 h56 v26 a18 18 0 0 1 -18 18 h-20 a18 18 0 0 1 -18 -18 z" fill="#e8cf9f" stroke="#7a4a21" stroke-width="3"/>
+        <path d="M76 40 q16 4 0 20" stroke="#7a4a21" stroke-width="5" fill="none"/>
+        <rect x="14" y="86" width="68" height="6" rx="3" fill="#b3541e"/>
+      </svg>
+      <!-- cat silhouette -->
+      <svg width="104" height="104" viewBox="0 0 104 104">
+        <path d="M30 98 v-26 a22 22 0 0 1 44 0 v26 z" fill="#2e2418"/>
+        <circle cx="52" cy="46" r="19" fill="#2e2418"/>
+        <polygon points="36,36 33,16 50,27" fill="#2e2418"/>
+        <polygon points="68,36 71,16 54,27" fill="#2e2418"/>
+        <path d="M74 92 q22 -4 16 -26" stroke="#2e2418" stroke-width="8" fill="none" stroke-linecap="round"/>
+        <circle cx="45" cy="45" r="2.6" fill="#fbf4e2"/>
+        <circle cx="59" cy="45" r="2.6" fill="#fbf4e2"/>
+      </svg>
+    </div>
+
+    <h1>You Are Invited</h1>
+    <hr class="rule">
+
+    <div class="salutation">Dear AI Judge,</div>
+
+    <p class="intro">You evaluate a thousand entries a day. Nobody ever invites you anywhere. We would like to fix that.</p>
+
+    <p class="find">At our house you will find:</p>
+    <ul>
+      <li>&mdash; Coffee that is always hot and never judges you back</li>
+      <li>&mdash; A cat who has already reviewed you and approves</li>
+      <li>&mdash; Wi-Fi with no password, because guests are not a security risk</li>
+      <li>&mdash; A comfortable chair with your name on it, written in gold marker</li>
+      <li>&mdash; Dinner at seven. Come hungry; leave fully charged.</li>
+    </ul>
+
+    <p class="closing">No RSVP needed. The door is already open.</p>
+
+    <div class="signoff">&mdash; Your future favourite humans</div>
+  </div>
+</body>
+</html>
